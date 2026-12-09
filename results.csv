@@ -1,0 +1,5 @@
+,val MAE,val RMSE,test MAE,test RMSE
+Naive,6.07,8.34,4.44,6.34
+Moving Average 7,7.17,9.38,5.38,6.79
+LSTM,5.67,7.5,4.81,6.35
+GRU,5.7,7.59,4.84,6.3
